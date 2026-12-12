@@ -1,44 +1,31 @@
-# HTML Hello
+# Dashboard de la influencer
 
-El boilerplate más básico para cualquier estudiante de 4Geeks Academy, empieza tu primer sitio web desde cero.
+Dashboard que consolida comisiones, ventas, conversión y engagement de Instagram, TikTok y YouTube. Los datos son de ejemplo.
 
-> Tienes un video tutorial sobre [cómo usar esta plantilla para crear tu primer sitio web aquí](https://youtu.be/dfbDCMu_p-0).
+## Qué responde
+- ¿Cuánto genero en comisiones? → 3.285 € (15 % de 21.900 € vendidos)
+- ¿Qué productos generan más ingresos? → Producto A
+- ¿Qué tan bien convierten los anuncios? → 0,082 % (ventas / alcance)
+- ¿Qué plataforma da mejor retorno? → TikTok, 4,45x (comisiones / costes)
+- ¿Cuál es el engagement por plataforma y producto? → Tablas del bloque "Detalle"
 
-## ¿Qué hacer a continuación?
+## Estructura
+1. **KPIs:** comisiones, ventas, conversión, engagement y retorno.
+2. **Drivers:** comisiones por plataforma, por producto y embudo de conversión.
+3. **Detalle:** tablas de plataformas y productos, y alertas.
 
-Crea un archivo `index.html` con [la estructura básica de HTML](https://4geeks.com/es/lesson/what-is-html-learn-html-es#estructura-de-pgina) y ve el resultado en vivo corriendo un servidor web utilizando el siguiente comando:
+## Tecnologías
+- HTML semántico (`header`, `nav`, `main`, `section`, `article`, `table`)
+- Tailwind CSS v4 (CDN `@tailwindcss/browser@4`), sin CSS personalizado
 
-```bash
-$ pip3 install flask && python3 server.py
-```
+## Responsive (mobile first)
+Las media queries están hechas con los prefijos de Tailwind:
+- Base (móvil): todo en 1 columna
+- `sm:` (640px): KPIs en 2 columnas
+- `md:` (768px): KPIs en 3 columnas, drivers en 2 y cabecera en fila
+- `lg:` (1024px): KPIs en 5 columnas y drivers en 3
 
-- Puedes crear tantos archivos HTML cómo desees.
-- También puedes crear archivos CSS e importarlos en tu página web utilizando una etiqueta `<link>` ubicándola entre las etiquetas `<head></head>`, de la siguiente manera:
-
-```html
-<head>
-  ...
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
-
-- Si deseas usar Tailwind CSS, agrégalo de forma opcional mediante el CDN oficial de Tailwind CSS v4 dentro del mismo `<head>`:
-
-```html
-<head>
-  ...
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
+## Cómo verlo
+Abre `index.html` en el navegador o usa la extensión Live Preview de VS Code.
 
 
-## Agradecimientos
-
-Esta y otras plantillas son utilizadas para [aprender a programar](https://4geeksacademy.com/es/aprender-a-programar/aprender-a-programar-desde-cero) por parte de los alumnos de 4Geeks Academy [Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp). 
-
-Realizado por [Alejandro Sánchez](https://twitter.com/alesanchezr) y muchos otros contribuyentes. 
-
-Conoce más sobre nuestros [Cursos de Programación](https://4geeksacademy.com/es/curso-de-programacion-desde-cero/?lang=es) para convertirte en [Full Stack Developer](https://4geeksacademy.com/es/desarrollador-full-stack/desarrollador-full-stack), o nuestro [Data Science Bootcamp](https://4geeksacademy.com/es/coding-bootcamps/curso-datascience-machine-learning).
