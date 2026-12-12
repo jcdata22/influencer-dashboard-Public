@@ -1,41 +1,29 @@
-# HTML Hello
+# Dashboard de la influencer
 
-The most basic boilerplate for any 4Geeks Academy student, start your very first website from scratch.
+Dashboard que consolida comisiones, ventas, conversión y engagement de Instagram, TikTok y YouTube. Los datos son de ejemplo.
 
-> There is a video tutorial on [how to use this template to create your very first website here](https://youtu.be/dfbDCMu_p-0).
+## Qué responde
+- ¿Cuánto genero en comisiones? → 3.285 € (15 % de 21.900 € vendidos)
+- ¿Qué productos generan más ingresos? → Producto A
+- ¿Qué tan bien convierten los anuncios? → 0,082 % (ventas / alcance)
+- ¿Qué plataforma da mejor retorno? → TikTok, 4,45x (comisiones / costes)
+- ¿Cuál es el engagement por plataforma y producto? → Tablas del bloque "Detalle"
 
-## What to do next?
+## Estructura
+1. **KPIs:** comisiones, ventas, conversión, engagement y retorno.
+2. **Drivers:** comisiones por plataforma, por producto y embudo de conversión.
+3. **Detalle:** tablas de plataformas y productos, y alertas.
 
-Create an `index.html` file with the [basic HTML structure](http://4geeks.com/lesson/what-is-html-learn-html#page-structure) and see it live by running a web-server using the following command:
+## Tecnologías
+- HTML semántico (`header`, `nav`, `main`, `section`, `article`, `table`)
+- Tailwind CSS v4 (CDN `@tailwindcss/browser@4`), sin CSS personalizado
 
-```bash
-$ pip3 install flask && python3 server.py
-```
+## Responsive (mobile first)
+Las media queries están hechas con los prefijos de Tailwind:
+- Base (móvil): todo en 1 columna
+- `sm:` (640px): KPIs en 2 columnas
+- `md:` (768px): KPIs en 3 columnas, drivers en 2 y cabecera en fila
+- `lg:` (1024px): KPIs en 5 columnas y drivers en 3
 
-- You can create as many HTML files as you want.
-- You can also create CSS files and import them into your website using a `<link>` tag placed between the `<head></head>` tags, like this:
-
-```html
-<head>
-  ...
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
-
-- If you want to use Tailwind CSS, add it optionally via the official Tailwind CSS v4 CDN inside the same `<head>`:
-
-```html
-<head>
-  ...
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
-
-### Contributors
-
-This template was built as part of the [Full Stack Developer course](https://4geeksacademy.com/us/coding-bootcamps/part-time-full-stack-developer) at [4Geeks Academy Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp) by [Alejandro Sanchez](https://twitter.com/alesanchezr) and [many other contributors](https://github.com/4GeeksAcademy/html-hello/graphs/contributors).
-
-You can find other templates and resources like this at the [school's GitHub page](https://github.com/4geeksacademy/).
+## Cómo verlo
+Abre `index.html` en el navegador o usa la extensión Live Preview de VS Code.
